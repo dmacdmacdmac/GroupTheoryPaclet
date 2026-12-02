@@ -1,0 +1,487 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     18486,        477]
+NotebookOptionsPosition[     14198,        388]
+NotebookOutlinePosition[     16399,        443]
+CellTagsIndexPosition[     16314,        438]
+WindowTitle->GroupQ
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[GridBox[{
+   {GridBox[{
+      {
+       ItemBox[Cell[BoxData[
+         RowBox[{
+          TemplateBox[{12},
+           "Spacer1"], Cell[
+          "DANIEL MC DONALD/ GROUP THEORY PACLET SYMBOL", "PacletNameCell",
+           TextAlignment->Center,ExpressionUUID->
+           "2b8e89cf-4d54-442d-9382-8730f1a4613a"], 
+          TemplateBox[{8},
+           "Spacer1"]}]],
+         TextAlignment->Center,ExpressionUUID->
+         "475b24b9-b881-4109-9b42-c540abc803eb"],
+        Background->RGBColor[0.490196, 0.576471, 0.690196],
+        ItemSize->Full], ""}
+     },
+     GridBoxAlignment->{"Rows" -> {{Center}}},
+     GridBoxItemSize->{"Columns" -> {Full, 
+         Scaled[0.02]}, "Rows" -> {{2.5}}}], Cell[TextData[{
+     Cell[BoxData[
+      TagBox[
+       ActionMenuBox[
+        FrameBox[Cell[TextData[{
+          "Related Guides",
+          " ",
+          Cell[BoxData[
+           GraphicsBox[
+            {GrayLevel[0.66667], Thickness[0.13], 
+             LineBox[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]},
+            AspectRatio->1,
+            ImageSize->20,
+            PlotRange->{{-3, 4}, {-1, 1}}]],ExpressionUUID->
+           "6816f51c-9229-4f20-8534-eb0b4ee7f23a"]
+         }],ExpressionUUID->"2992cb33-555a-4eaf-af40-4962d10f9524"],
+         StripOnInput->False],{
+        "\"Extra Group Theory Functionality\"" :> 
+         Documentation`HelpLookup[
+          "paclet:DanielMcDonald/GroupTheoryPaclet/guide/\
+ExtraGroupTheoryFunctionality"]},
+        Appearance->None,
+        MenuAppearance->Automatic,
+        MenuStyle->"MoreAbout"],
+       MouseAppearanceTag["LinkHand"]]],
+      LineSpacing->{1.4, 0},ExpressionUUID->
+      "2c02b776-7032-4d9d-aaf4-bf8f111f18ee"],
+     "\[ThickSpace]\[ThickSpace]\[ThickSpace]\[ThickSpace]\[ThickSpace]\
+\[ThickSpace]",
+     Cell[BoxData[
+      TagBox[
+       ActionMenuBox[
+        FrameBox[Cell[TextData[{
+          "URL",
+          " ",
+          Cell[BoxData[
+           GraphicsBox[
+            {GrayLevel[0.66667], Thickness[0.13], 
+             LineBox[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]},
+            AspectRatio->1,
+            ImageSize->20,
+            PlotRange->{{-3, 4}, {-1, 1}}]],ExpressionUUID->
+           "8afc3b91-26d4-40ce-bc0a-1e938d9bb86b"]
+         }],ExpressionUUID->"b25b0f3e-3935-4748-8d74-070221e96a04"],
+         StripOnInput->False],{
+        "\"DanielMcDonald/GroupTheoryPaclet/ref/GroupQ\"" :> None, 
+         "\"Copy Wolfram Documentation Center URL\"" :> 
+         Module[{DocumentationSearch`Private`nb$}, 
+           DocumentationSearch`Private`nb$ = 
+            NotebookPut[
+             Notebook[{Cell["DanielMcDonald/GroupTheoryPaclet/ref/GroupQ"]}, 
+               Visible -> False]]; 
+           SelectionMove[DocumentationSearch`Private`nb$, All, Notebook]; 
+           FrontEndTokenExecute[DocumentationSearch`Private`nb$, "Copy"]; 
+           NotebookClose[DocumentationSearch`Private`nb$]; Null], Delimiter, 
+         "\"Copy web URL\"" :> 
+         Module[{DocumentationSearch`Private`nb$}, 
+           DocumentationSearch`Private`nb$ = 
+            NotebookPut[
+             Notebook[{
+               Cell[BoxData[
+                 MakeBoxes[
+                  Hyperlink[
+                   "http://reference.wolfram.com/language/DanielMcDonald/\
+GroupTheoryPaclet/ref/GroupQ.html"], StandardForm]], "Input", 
+                 TextClipboardType -> "PlainText"]}, Visible -> False]]; 
+           SelectionMove[DocumentationSearch`Private`nb$, All, Notebook]; 
+           FrontEndTokenExecute[DocumentationSearch`Private`nb$, "Copy"]; 
+           NotebookClose[DocumentationSearch`Private`nb$]; Null], 
+         "\"Go to web URL\"" :> 
+         FrontEndExecute[{
+           NotebookLocate[{
+             URL[If[TrueQ[False], 
+                 "http://reference.wolfram.com/system-modeler/", 
+                 "http://reference.wolfram.com/language/"] <> 
+               "DanielMcDonald/GroupTheoryPaclet/ref/GroupQ" <> ".html"], 
+              None}]}]},
+        Appearance->None,
+        MenuAppearance->Automatic,
+        MenuStyle->"URLMenu"],
+       MouseAppearanceTag["LinkHand"]]],
+      LineSpacing->{1.4, 0},ExpressionUUID->
+      "b2eb0dbc-6730-4e11-a0bd-73bb33033bd7"]
+    }], "AnchorBar",
+     CacheGraphics->False,ExpressionUUID->
+     "bb89a78f-935e-46ce-97e5-678233803ae0"]}
+  }]], "AnchorBarGrid",
+ GridBoxOptions->{GridBoxItemSize->{"Columns" -> {
+     Scaled[0.65], {
+      Scaled[0.34]}}, "ColumnsIndexed" -> {}, "Rows" -> {{1.}}, 
+   "RowsIndexed" -> {}}},
+ CellID->1,ExpressionUUID->"5abde45f-05b3-4007-99a5-d23fc284322c"],
+
+Cell["DanielMcDonald`GroupTheoryPaclet`", "ContextNameCell",ExpressionUUID->"c92509c2-07d6-4e75-9c52-9129c2a2416c"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[GridBox[{
+   {Cell[TextData[{
+     Cell[
+     "GroupQ", "ObjectName",ExpressionUUID->
+      "9b6cd79a-3b61-4dde-a546-d8d3882c0698"],
+     Cell[BoxData[
+      TemplateBox[{8},
+       "Spacer1"]],ExpressionUUID->"2f3a3967-dd19-425b-a6f0-8f24e464e864"],
+     Cell[BoxData[
+     ""], "ObjectNameTranslation",ExpressionUUID->
+      "deaa02e9-8114-4754-8b6c-6ba37078fd5e"]
+    }],ExpressionUUID->"aa38b64b-a6ef-4376-8f73-f0bf2ae98240"], 
+    "\[SpanFromLeft]"}
+  }]], "ObjectNameGrid",ExpressionUUID->"bfe03ea6-ee9f-4f05-92b1-\
+d456e924ef37"],
+
+Cell[BoxData[GridBox[{
+   {"", Cell[TextData[{
+     Cell[BoxData[
+      RowBox[{
+       TemplateBox[{
+         Cell[
+          TextData["GroupQ"]], 
+         "paclet:DanielMcDonaldGroupTheoryPaclet/ref/GroupQ", 
+         "DanielMcDonaldGroupTheoryPaclet Package Symbol"},
+        "PackageLink",
+        BaseStyle->"InlineFormula"], "[", 
+       StyleBox["g", "TI"], "]"}]], "InlineFormula",
+      FontFamily->"Source Sans Pro",ExpressionUUID->
+      "1cc416c6-513f-4bf1-93dc-45fc2acb0266"],
+     "\[LineSeparator]tests if ",
+     Cell[BoxData[
+      StyleBox["g", "TI"]], "InlineFormula",
+      FontFamily->"Source Sans Pro",ExpressionUUID->
+      "666e58d0-eb7e-4ab9-b9e4-22b61c78d378"],
+     " is a group."
+    }],ExpressionUUID->"42ab42be-9aaa-46af-8bc3-97930ae4d420"]}
+  }]], "Usage",
+ CellID->389426005,ExpressionUUID->"5bec3d2f-2449-4650-ad74-f3a3ec116f32"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[Cell[BoxData[
+ ButtonBox[Cell[TextData[{
+   Cell[BoxData[
+    DynamicBox[ToBoxes[
+      If[
+       MatchQ[
+        CurrentValue[
+         EvaluationNotebook[], {TaggingRules, "Openers", "NotesSection"}, 
+         Closed], 
+        Alternatives[Open, True]], 
+       Style[
+        Graphics[{
+          Thickness[0.18], 
+          RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+          Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+         PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+        0.68 Inherited], 
+       Rotate[
+        Style[
+         Graphics[{
+           Thickness[0.18], 
+           RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+           Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+          PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+         0.68 Inherited], Rational[1, 2] Pi, {-1.65, -1}]]],
+     ImageSizeCache->{
+      13.600000000000001`, {-0.1685058593749993, 13.768505859375}}]],
+    ExpressionUUID->"840d1d1b-e9d1-4067-be7b-8c69bfd0c948"],
+   Cell[BoxData[
+    TemplateBox[{1},
+     "Spacer1"]],ExpressionUUID->"e8f428eb-4f95-4290-bd8b-4c3a9023c961"],
+   "Details and Options"
+  }], "NotesFrameText",ExpressionUUID->"69f7f93c-ddd0-49df-ad88-ce2a7ec4e039"],
+  Appearance->{Automatic, None, "Normal", Automatic},
+  BaseStyle->None,
+  ButtonFunction:>(FrontEndExecute[{
+     FrontEnd`SelectionMove[
+      FrontEnd`SelectedNotebook[], All, ButtonCell], 
+     FrontEndToken["OpenCloseGroup"], 
+     FrontEnd`SelectionMove[
+      FrontEnd`SelectedNotebook[], After, CellContents]}]& ),
+  Evaluator->None,
+  Method->
+   "Preemptive"]],ExpressionUUID->"d6b82029-9f13-4df8-ba20-507d1224659c"]], \
+"NotesSection",
+ WholeCellGroupOpener->True,
+ CellGroupingRules->{"SectionGrouping", 50},
+ CacheGraphics->False,
+ CellID->232228047,ExpressionUUID->"1f97dd93-ba1a-4807-bef7-ab39a1450585"],
+
+Cell["\<\
+A group is a set equipped with an associative binary operation on its \
+elements such that there is an identity element and every element has an \
+inverse element.\
+\>", "Notes",
+ CellID->1700193626,ExpressionUUID->"e8bddd24-c0fe-44fa-8605-eb3aa773f89d"]
+}, Dynamic[CurrentValue[
+ EvaluationNotebook[], {TaggingRules, "Openers", "NotesSection"}, Closed]]]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ Cell[BoxData[
+  DynamicBox[ToBoxes[
+    If[
+     MatchQ[
+      CurrentValue[
+       EvaluationNotebook[], {
+       TaggingRules, "Openers", "PrimaryExamplesSection"}, Open], 
+      Alternatives[True, Open]], 
+     Style[
+      Graphics[{
+        Thickness[0.18], 
+        RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+        Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+       PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+      0.68 Inherited], 
+     Rotate[
+      Style[
+       Graphics[{
+         Thickness[0.18], 
+         RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+         Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+        PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+       0.68 Inherited], Rational[1, 2] Pi, {-1.65, -1}]]],
+   ImageSizeCache->{
+    13.600000000000001`, {4.251494140625001, 9.348505859375}}]],
+  ExpressionUUID->"132809da-bfb2-4675-97b8-026ed20895a4"],
+ Cell[BoxData[
+  TemplateBox[{1},
+   "Spacer1"]],ExpressionUUID->"19b38f98-c47d-4bc0-b362-953cda0a2e05"],
+ "Examples",
+ "\[NonBreakingSpace]\[NonBreakingSpace]",
+ Cell["(1)", "ExampleCount",ExpressionUUID->
+  "576ce2e3-163e-4583-935b-15c5e266aac2"]
+}], "PrimaryExamplesSection",
+ WholeCellGroupOpener->True,
+ CacheGraphics->False,
+ CellTags->"PrimaryExamplesSection",
+ CellID->1078999330,ExpressionUUID->"37cc67f6-eee9-4f58-9b70-e225489954f8"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanielMcDonald`GroupTheoryPaclet`\>\"", 
+  "]"}]], "Input", "ExampleInitialization",
+ CellLabel->"In[1]:=",
+ CellID->2031683593,ExpressionUUID->"d44becc4-e7ee-45ee-bcff-8e91db915c24"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ Cell[BoxData[
+  DynamicBox[ToBoxes[
+    If[
+     MatchQ[
+      CurrentValue[
+       EvaluationNotebook[], {TaggingRules, "Openers", "ExampleSection", "0"},
+        Closed], 
+      Alternatives[Open, True]], 
+     Style[
+      Graphics[{
+        Thickness[0.18], 
+        RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+        Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+       PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+      0.68 Inherited], 
+     Rotate[
+      Style[
+       Graphics[{
+         Thickness[0.18], 
+         RGBColor[0.8509803921568627, 0.396078431372549, 0], 
+         Line[{{-1.8, 0.5}, {0, 0}, {1.8, 0.5}}]}, AspectRatio -> 1, 
+        PlotRange -> {{-3, 4}, {-1, 1}}, ImageSize -> 20], Magnification -> 
+       0.68 Inherited], Rational[1, 2] Pi, {-1.65, -1}]]],
+   ImageSizeCache->{
+    13.600000000000001`, {4.551318359375001, 9.048681640625}}]],
+  ExpressionUUID->"59e92ca1-ab46-4b5b-b09c-e123e735e3c3"],
+ Cell[BoxData[
+  TemplateBox[{1},
+   "Spacer1"]],ExpressionUUID->"5bf531ba-f661-40d3-8a84-b15c51a8d62c"],
+ "Basic Examples",
+ "\[NonBreakingSpace]\[NonBreakingSpace]",
+ Cell["(1)", "ExampleCount",ExpressionUUID->
+  "b709473d-55bb-4a08-ad6e-7fe69b758e56"]
+}], "ExampleSection", "ExampleSection",
+ WholeCellGroupOpener->True,
+ CacheGraphics->False,
+ CellID->1389824042,ExpressionUUID->"6cf8e458-5acf-4eac-bd87-075ef5c89e7f"],
+
+Cell["Test that an object is a group:", "Notes",
+ CellID->995405235,ExpressionUUID->"8a4828a0-98b4-4001-bfc0-4627a2d45e99"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"GroupQ", "[", 
+  RowBox[{"MathieuGroupM11", "[", "]"}], "]"}]], "Input",
+ CellProlog:>Needs["DanielMcDonald`GroupTheoryPaclet`"],
+ CellLabel->"In[1]:=",
+ CellID->1646163331,ExpressionUUID->"56bbf3c2-b0e9-4dbf-b181-5e51862df45d"],
+
+Cell[BoxData["True"], "Output",
+ CellLabel->"Out[1]=",
+ CellID->1324573017,ExpressionUUID->"4f1a80cf-deb0-4325-a8a4-69d613114e81"]
+}, Open  ]]
+}, Dynamic[CurrentValue[
+ EvaluationNotebook[], {TaggingRules, "Openers", "ExampleSection", "0"}, 
+  Closed]]]]
+}, Dynamic[CurrentValue[
+ EvaluationNotebook[], {TaggingRules, "Openers", "PrimaryExamplesSection"}, 
+  Closed]]]],
+
+Cell[BoxData[GridBox[{
+   {
+    DynamicBox[FEPrivate`ImportImage[
+      FrontEnd`FileName[{"Documentation", "FooterIcons"}, 
+       "RelatedFunction.png"]],
+     ImageSizeCache->{50., {26.47265625, 33.52734375}}], GridBox[{
+      {
+       StyleBox[
+        RowBox[{"See", " ", "Also"}], "SeeAlsoSection"]}
+     }]}
+  }]], "SeeAlsoSection",ExpressionUUID->"d0ff57da-dc7d-4433-87ce-\
+d4e044076439"],
+
+Cell[BoxData[GridBox[{
+   {
+    DynamicBox[FEPrivate`ImportImage[
+      FrontEnd`FileName[{"Documentation", "FooterIcons"}, "RelatedGuide.png"]],
+     ImageSizeCache->{50., {26.47265625, 33.52734375}}], GridBox[{
+      {
+       StyleBox[
+        RowBox[{"Related", " ", "Guides"}], "MoreAboutSection"]},
+      {
+       RowBox[{"\[FilledVerySmallSquare]", Cell[BoxData[
+         TemplateBox[{
+           Cell[
+            TextData["Extra Group Theory Functionality"]], 
+           "paclet:DanielMcDonald/GroupTheoryPaclet/guide/\
+ExtraGroupTheoryFunctionality"},
+          "RefLinkPlain",
+          BaseStyle->{"MoreAbout"}]], "MoreAbout",ExpressionUUID->
+         "47e2188a-1f47-4139-9077-3a6f34e81e01"]}]}
+     }]}
+  }]], "MoreAboutSection",ExpressionUUID->"a1a32335-52e5-4a93-998b-\
+423498ddfeb7"],
+
+Cell[" ", "FooterCell",ExpressionUUID->"280d56cf-6a17-4c91-8baa-d1bbf02c6471"]
+},
+Saveable->False,
+ScreenStyleEnvironment->"Working",
+WindowSize->{900, 830},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+WindowTitle->"GroupQ",
+TaggingRules->{
+ "ModificationHighlight" -> False, "ColorType" -> "", "LinkTrails" -> "", 
+  "ExampleCounter" -> 1, 
+  "Openers" -> {
+   "PrimaryExamplesSection" -> Open, "ExampleSection" -> {"0" -> Open}, 
+    "AllOptsTable" -> Closed, "NotesSection" -> Closed}, "NewStyles" -> True, 
+  "CitationPopupData" -> $Failed, "ShowCitation" -> False, "HasOptions" -> 
+  True, "RootCaptions" -> "", "HeaderCoreAreaLink" -> {}, 
+  "Metadata" -> {
+   "built" -> "{2025, 8, 15, 13, 15, 51.849668}", 
+    "history" -> {"XX", "", "", ""}, "context" -> 
+    "DanielMcDonald`GroupTheoryPaclet`", "keywords" -> {}, 
+    "specialkeywords" -> {}, "tutorialcollectionlinks" -> {}, "index" -> True,
+     "label" -> "Daniel Mc Donald/ Group Theory Paclet Symbol", "language" -> 
+    "en", "paclet" -> "DanielMcDonald/GroupTheoryPaclet", "status" -> "None", 
+    "summary" -> "GroupQ[g] tests if g is a group.", "synonyms" -> {}, 
+    "tabletags" -> {}, "title" -> "GroupQ", "titlemodifier" -> "", 
+    "metadescription" -> "", "windowtitle" -> "GroupQ", "type" -> "Symbol", 
+    "uri" -> "DanielMcDonald/GroupTheoryPaclet/ref/GroupQ"}},
+CellContext->"Global`",
+FrontEndVersion->"14.2 for Mac OS X x86 (64-bit) (June 4, 2024)",
+StyleDefinitions->Notebook[{
+   Cell[
+    StyleData[
+    StyleDefinitions -> FrontEnd`FileName[{"Wolfram"}, "Reference.nb"]]], 
+   Cell[
+    StyleData["Input"], CellContext -> "Global`"], 
+   Cell[
+    StyleData["Output"], CellContext -> "Global`"]}, Visible -> False, 
+  FrontEndVersion -> "14.2 for Mac OS X x86 (64-bit) (June 4, 2024)", 
+  StyleDefinitions -> "Default.nb"],
+ExpressionUUID->"a1b2748c-2496-4c5b-bffb-12528464f663"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "PrimaryExamplesSection"->{
+  Cell[9030, 241, 1438, 38, 34, "PrimaryExamplesSection",ExpressionUUID->"37cc67f6-eee9-4f58-9b70-e225489954f8",
+   CellTags->"PrimaryExamplesSection",
+   CellID->1078999330]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"PrimaryExamplesSection", 16114, 431}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[578, 21, 4547, 110, 50, "AnchorBarGrid",ExpressionUUID->"5abde45f-05b3-4007-99a5-d23fc284322c",
+ CellID->1],
+Cell[5128, 133, 115, 0, 22, "ContextNameCell",ExpressionUUID->"c92509c2-07d6-4e75-9c52-9129c2a2416c"],
+Cell[CellGroupData[{
+Cell[5268, 137, 549, 14, 57, "ObjectNameGrid",ExpressionUUID->"bfe03ea6-ee9f-4f05-92b1-d456e924ef37"],
+Cell[5820, 153, 863, 22, 106, "Usage",ExpressionUUID->"5bec3d2f-2449-4650-ad74-f3a3ec116f32",
+ CellID->389426005]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6720, 180, 1916, 48, 34, "NotesSection",ExpressionUUID->"1f97dd93-ba1a-4807-bef7-ab39a1450585",
+ CellGroupingRules->{"SectionGrouping", 50},
+ CellID->232228047],
+Cell[8639, 230, 264, 5, 70, "Notes",ExpressionUUID->"e8bddd24-c0fe-44fa-8605-eb3aa773f89d",
+ CellID->1700193626]
+}, Dynamic[CurrentValue[EvaluationNotebook[], {TaggingRules, "Openers", "NotesSection"}, Closed]]]],
+Cell[CellGroupData[{
+Cell[9030, 241, 1438, 38, 34, "PrimaryExamplesSection",ExpressionUUID->"37cc67f6-eee9-4f58-9b70-e225489954f8",
+ CellTags->"PrimaryExamplesSection",
+ CellID->1078999330],
+Cell[10471, 281, 225, 4, 29, "Input",ExpressionUUID->"d44becc4-e7ee-45ee-bcff-8e91db915c24",
+ CellID->2031683593],
+Cell[CellGroupData[{
+Cell[10721, 289, 1416, 37, 29, "ExampleSection",ExpressionUUID->"6cf8e458-5acf-4eac-bd87-075ef5c89e7f",
+ CellID->1389824042],
+Cell[12140, 328, 123, 1, 34, "Notes",ExpressionUUID->"8a4828a0-98b4-4001-bfc0-4627a2d45e99",
+ CellID->995405235],
+Cell[CellGroupData[{
+Cell[12288, 333, 252, 5, 28, "Input",ExpressionUUID->"56bbf3c2-b0e9-4dbf-b181-5e51862df45d",
+ CellID->1646163331],
+Cell[12543, 340, 130, 2, 36, "Output",ExpressionUUID->"4f1a80cf-deb0-4325-a8a4-69d613114e81",
+ CellID->1324573017]
+}, Open  ]]
+}, Dynamic[CurrentValue[EvaluationNotebook[], {TaggingRules, "Openers", "ExampleSection", "0"}, Closed]]]]
+}, Dynamic[CurrentValue[EvaluationNotebook[], {TaggingRules, "Openers", "PrimaryExamplesSection"}, Closed]]]],
+Cell[12915, 351, 396, 11, 112, "SeeAlsoSection",ExpressionUUID->"d0ff57da-dc7d-4433-87ce-d4e044076439"],
+Cell[13314, 364, 799, 20, 112, "MoreAboutSection",ExpressionUUID->"a1a32335-52e5-4a93-998b-423498ddfeb7"],
+Cell[14116, 386, 78, 0, 24, "FooterCell",ExpressionUUID->"280d56cf-6a17-4c91-8baa-d1bbf02c6471"]
+}
+]
+*)
+
+(* End of internal cache information *)
+
