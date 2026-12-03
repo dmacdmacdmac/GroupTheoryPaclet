@@ -9,6 +9,8 @@ env:
   RESOURCE_PUBLISHER_TOKEN: ${{ secrets.RESOURCE_PUBLISHER_TOKEN }}
   WOLFRAMSCRIPT_ENTITLEMENTID: ${{ secrets.WOLFRAMSCRIPT_ENTITLEMENTID }}
   WLPR_PACLET_SITE: https://resources.wolframcloud.com/PacletRepository/pacletsite
+  WOLFRAM_USER: ${{ secrets.WOLFRAM_USER }}
+  WOLFRAM_PASS: ${{ secrets.WOLFRAM_PASS }}
 jobs: 
   Build: 
     name: Build
