@@ -21,7 +21,7 @@ jobs:
     steps: 
     - name: Checkout
       id: checkout-code-step
-      uses: actions/checkout@v3
+      uses: actions/checkout@v6
     - name: Build
       id: build-paclet-step
       uses: WolframResearch/build-paclet@v1.11.0
